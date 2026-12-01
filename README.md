@@ -8,7 +8,7 @@ Most of my time goes into building backend systems, APIs, and solving problems t
 
 My primary stack is **Python, Django, FastAPI, and PostgreSQL**. I also work with Docker, Redis, RabbitMQ, Celery, and Linux.
 
-Currently building **[Forest AI Journal](https://github.com/TilakMirajkar/forest-ai-journal)** — an AI-powered journaling app focused on self-reflection and personal growth.
+Currently building **[Forest AI Journal](https://github.com/TilakMirajkar/forest-ai)** — an AI-powered journaling app focused on self-reflection and personal growth.
 
 Outside of work, I enjoy experimenting with new technologies, designing things, exploring system architecture, and occasionally going down random technical rabbit holes.
 
